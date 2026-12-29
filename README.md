@@ -37,3 +37,7 @@ git clone https://github.com/WKDev/korean-polisher ~/.codex/skills/korean-polish
 ## 함께 보면 좋은 프로젝트
 
 긴 글을 고칠 때는 [im-not-ai](https://github.com/epoko77-ai/im-not-ai)와 [korean-humanizer](https://github.com/dotoricode/korean-humanizer)가 더 맞습니다.
+
+## 라이선스
+
+[MIT](LICENSE)
